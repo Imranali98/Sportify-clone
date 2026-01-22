@@ -50,14 +50,18 @@ Volume control
 Responsive behavior for smaller screens
 
 📂 Project Structure
-Spotify-Clone/
+
+Spotify-Clone
 │
 ├── index.html
+|
 ├── style.css
-├── Assets/
+|
+├── Assets
 │   ├── images
 │   ├── icons
 │   └── logos
+|
 └── README.md
 
 🚀 How to Run the Project
